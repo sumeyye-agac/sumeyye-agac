@@ -16,7 +16,7 @@ Machine learning scientist with a PhD in Computer Engineering (Bogazici Universi
 - Model efficiency: pruning, knowledge distillation, TF Lite conversion, edge benchmarks
 - Real-time sensor streaming and data collection (BLE to browser dashboards)
 - LLM agents and MCP servers over sensor data
-- From-scratch implementations and older course projects
+- From-scratch & course projects: EM-GMM, VAE, MLP LM, k-means, homography
 
 ### Stack
 
