@@ -24,6 +24,6 @@ Python · PyTorch · TensorFlow / TF Lite · Streamlit · FastAPI · WebSocket /
 
 *Currently exploring what LLM agents can do with wearable data.*
 
-🔗 [Website](https://sumeyye-agac.github.io/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/sumeyyeagac/) &nbsp;|&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GnrF2DsAAAAJ&hl=tr&oi=ao)
+🔗 [LinkedIn](https://www.linkedin.com/in/sumeyyeagac/) &nbsp;|&nbsp; [Google Scholar](https://scholar.google.com/citations?user=GnrF2DsAAAAJ&hl=tr&oi=ao)
 
 <img src="https://img.shields.io/github/stars/sumeyye-agac?label=Stars" alt="stars">
