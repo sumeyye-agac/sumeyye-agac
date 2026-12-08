@@ -2,6 +2,15 @@
 
 Machine learning scientist with a PhD in Computer Engineering (Bogazici University). I specialize in compressing deep learning models for devices with limited memory and compute. My repos cover the full path: collecting sensor data, training models, compressing them, and testing them for on-device use.
 
+### What you'll find here
+
+- Sensor-based human activity recognition and event detection
+- Model efficiency: pruning, knowledge distillation, TF Lite conversion, edge benchmarks
+- Real-time sensor streaming and data collection (BLE to browser dashboards)
+- LLM agents and MCP servers over sensor data
+- From-scratch & course projects: EM-GMM, VAE, MLP LM, k-means, homography
+
+
 ### Data I've worked with
 
 - IMU motion signals (accelerometer, gyroscope), the core of my PhD
@@ -10,13 +19,7 @@ Machine learning scientist with a PhD in Computer Engineering (Bogazici Universi
 - Consumer wearable data: sleep, steps, activity (Fitbit)
 - Also some computer vision (pose estimation, image classification) and text
 
-### What you'll find here
 
-- Sensor-based human activity recognition and event detection
-- Model efficiency: pruning, knowledge distillation, TF Lite conversion, edge benchmarks
-- Real-time sensor streaming and data collection (BLE to browser dashboards)
-- LLM agents and MCP servers over sensor data
-- From-scratch & course projects: EM-GMM, VAE, MLP LM, k-means, homography
 
 ### Stack
 
